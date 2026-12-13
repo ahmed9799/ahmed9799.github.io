@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 53 44" fill="#c2a6ff"><path d="M0 42 20 2h10L10 42zM16 42 33 8l19 34H40l-7-14-7 14z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 1040" role="img" aria-label="AhmedDevStudio">
+  <defs>
+    <linearGradient id="ink" x1="0" y1="0.6" x2="1" y2="0.35">
+      <stop stop-color="#ce98ff"/><stop offset=".5" stop-color="#9024fc"/><stop offset="1" stop-color="#5b9bff"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(-100 0) scale(.99)">
+    <path fill="url(#ink)" fill-rule="evenodd" d="M116 795 477 257 605 484 474 795H363L504 655 316 674 248 795ZM374 582H550L469 441Z M501 795 710 313H935L869 417H767L653 675H864C1001 675 1073 416 906 414L890 414 955 311C1080 317 1150 424 1120 562 1090 702 983 795 860 795Z"/>
+    <path fill="#4cecf9" d="M890 414 955 311Q1056 315 1104 410Z"/>
+  </g>
+</svg>

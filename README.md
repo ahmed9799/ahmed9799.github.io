@@ -1,4 +1,8 @@
-# Ahmed · معرض أعمال أحمد
+<p align="center">
+  <a href="https://ahmed9799.github.io/"><img src="brand/AhmedDevStudio-share.png" width="760" alt="AhmedDevStudio"></a>
+</p>
+
+# AhmedDevStudio · معرض الأعمال
 
 [تصفّح المعرض بالعربية](https://ahmed9799.github.io/) · [Explore in English](https://ahmed9799.github.io/?lang=en)
 

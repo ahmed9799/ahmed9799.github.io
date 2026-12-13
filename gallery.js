@@ -41,7 +41,7 @@ const projects = [
   }
 ]
 const labels={
-  author:['أحمد','Ahmed'],portfolio:['معرض الأعمال','Portfolio'],
+  portfolio:['معرض الأعمال','Portfolio'],
   terms:['حقوق الاستخدام','Usage rights'],watch:['شاهد العرض','Watch demo'],
   projects:['جميع المشاريع','All projects'],reserved:['جميع الحقوق محفوظة','All rights reserved'],
   restriction:['يُمنع الاستخدام التجاري دون إذن كتابي مسبق من أحمد.','Commercial use requires prior written permission from Ahmed.'],
@@ -85,7 +85,7 @@ function render(){
   root.dir=tr('rtl','ltr')
   el('language').lastElementChild.textContent=tr('English','العربية')
   el('language').lastElementChild.lang=tr('en','ar')
-  document.title=tr('أحمد — معرض الأعمال','Ahmed — Selected Work')
+  document.title=tr('AhmedDevStudio — معرض الأعمال','AhmedDevStudio — Selected Work')
   document.querySelectorAll('[data-label]').forEach(node=>node.textContent=labels[node.dataset.label][lang])
   document.querySelectorAll('.dismiss').forEach(node=>node.setAttribute('aria-label',tr('إغلاق','Close')))
   el('terms').setAttribute('aria-label',labels.terms[lang])
